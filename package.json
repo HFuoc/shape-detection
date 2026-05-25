@@ -1,0 +1,11 @@
+{
+  "name": "shape-detect-model",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix shape-detect-app run dev",
+    "build": "npm --prefix shape-detect-app run build",
+    "lint": "npm --prefix shape-detect-app run lint",
+    "test": "npm --prefix shape-detect-app run test",
+    "preview": "npm --prefix shape-detect-app run preview"
+  }
+}
